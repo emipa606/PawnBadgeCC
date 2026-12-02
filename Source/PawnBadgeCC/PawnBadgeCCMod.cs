@@ -14,7 +14,7 @@ internal class PawnBadgeCCMod : Mod
     /// <summary>
     ///     The instance of the settings to be read by the mod
     /// </summary>
-    public static PawnBadgeCCMod Instance;
+    private static PawnBadgeCCMod Instance;
 
     private static string currentVersion;
 
@@ -417,6 +417,87 @@ internal class PawnBadgeCCMod : Mod
         }
     ];
 
+    private readonly List<BadgeDef> swRebels =
+    [
+        new()
+        {
+            defName = "SWRebelsEM", label = "Star Wars Rebels Emblem", description = "Star Wars Rebels Emblem",
+            icon = "SWRebels/SWRebels_Emblem"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank1", label = "Army Lieutenant", description = "Army Lieutenant",
+            icon = "SWRebels/SWRebels1_ArmyLieutenant"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank2", label = "Army Captain", description = "Army Captain",
+            icon = "SWRebels/SWRebels2_ArmyCaptain"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank3", label = "Army Major", description = "Army Major",
+            icon = "SWRebels/SWRebels3_ArmyMajor"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank4", label = "Army Commander", description = "Army Commander",
+            icon = "SWRebels/SWRebels4_ArmyCommander"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank5", label = "Army Colonel", description = "Army Colonel",
+            icon = "SWRebels/SWRebels5_ArmyColonel"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank6", label = "Army Admiral", description = "Army Admiral",
+            icon = "SWRebels/SWRebels6_ArmyAdmiral"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank7", label = "Navy Lieutenant", description = "Navy Lieutenant",
+            icon = "SWRebels/SWRebels7_NavyLieutenant"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank8", label = "Navy Captain", description = "Navy Captain",
+            icon = "SWRebels/SWRebels8_NavyCaptain"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank9", label = "Navy Major", description = "Navy Major",
+            icon = "SWRebels/SWRebels9_NavyMajor"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank10", label = "Navy Commander", description = "Navy Commander",
+            icon = "SWRebels/SWRebels10_NavyCommander"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank11", label = "Navy Rear Admiral", description = "Navy Rear Admiral",
+            icon = "SWRebels/SWRebels11_NavyRearAdmiral"
+        },
+
+        new()
+        {
+            defName = "SWRebelsRank12", label = "Navy Surface Marshal", description = "Navy Surface Marshal",
+            icon = "SWRebels/SWRebels12_NavySurfaceMarshal"
+        }
+    ];
+
     private readonly List<BadgeDef> swiaArmy =
     [
         new()
@@ -621,92 +702,6 @@ internal class PawnBadgeCCMod : Mod
         }
     ];
 
-    private readonly List<BadgeDef> swRebels =
-    [
-        new()
-        {
-            defName = "SWRebelsEM", label = "Star Wars Rebels Emblem", description = "Star Wars Rebels Emblem",
-            icon = "SWRebels/SWRebels_Emblem"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank1", label = "Army Lieutenant", description = "Army Lieutenant",
-            icon = "SWRebels/SWRebels1_ArmyLieutenant"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank2", label = "Army Captain", description = "Army Captain",
-            icon = "SWRebels/SWRebels2_ArmyCaptain"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank3", label = "Army Major", description = "Army Major",
-            icon = "SWRebels/SWRebels3_ArmyMajor"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank4", label = "Army Commander", description = "Army Commander",
-            icon = "SWRebels/SWRebels4_ArmyCommander"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank5", label = "Army Colonel", description = "Army Colonel",
-            icon = "SWRebels/SWRebels5_ArmyColonel"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank6", label = "Army Admiral", description = "Army Admiral",
-            icon = "SWRebels/SWRebels6_ArmyAdmiral"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank7", label = "Navy Lieutenant", description = "Navy Lieutenant",
-            icon = "SWRebels/SWRebels7_NavyLieutenant"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank8", label = "Navy Captain", description = "Navy Captain",
-            icon = "SWRebels/SWRebels8_NavyCaptain"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank9", label = "Navy Major", description = "Navy Major",
-            icon = "SWRebels/SWRebels9_NavyMajor"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank10", label = "Navy Commander", description = "Navy Commander",
-            icon = "SWRebels/SWRebels10_NavyCommander"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank11", label = "Navy Rear Admiral", description = "Navy Rear Admiral",
-            icon = "SWRebels/SWRebels11_NavyRearAdmiral"
-        },
-
-        new()
-        {
-            defName = "SWRebelsRank12", label = "Navy Surface Marshal", description = "Navy Surface Marshal",
-            icon = "SWRebels/SWRebels12_NavySurfaceMarshal"
-        }
-    ];
-
-    /// <summary>
-    ///     The private settings
-    /// </summary>
-    private PawnBadgeCCSettings settings;
-
     /// <summary>
     ///     Cunstructor
     /// </summary>
@@ -726,9 +721,9 @@ internal class PawnBadgeCCMod : Mod
     {
         get
         {
-            settings ??= GetSettings<PawnBadgeCCSettings>();
+            field ??= GetSettings<PawnBadgeCCSettings>();
 
-            return settings;
+            return field;
         }
     }
 
@@ -787,7 +782,7 @@ internal class PawnBadgeCCMod : Mod
         Instance.UpdateBadges();
     }
 
-    public void UpdateBadges()
+    private void UpdateBadges()
     {
         setBadgeSetVisibility(gdi, Settings.GDI, false);
         setBadgeSetVisibility(gdi, Settings.GDIClean, true);
