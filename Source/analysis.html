@@ -8,42 +8,49 @@
 </head>
 <body>
 <h1>Pawn Badge - Collection analysis</h1>
-<h2 id="recommendations-for-pawn-badge-collection-mod">Recommendations for &quot;Pawn Badge - Collection&quot; Mod</h2>
-<h3 id="ensure-exposedata-is-implemented-correctly">1. Ensure <code>ExposeData</code> is Implemented Correctly</h3>
-<p><strong>Title:</strong> Verify <code>ExposeData</code> Implementation<br />
-<strong>Implementation Idea:</strong> Ensure that the <code>ExposeData</code> method in <code>PawnBadgeCCSettings</code> correctly serializes and deserializes all necessary fields. This is crucial for maintaining user settings across game saves.<br />
-<strong>Confidence:</strong> High<br />
-<strong>Source:</strong> Semantic summary (no Trello card)</p>
-<h3 id="optimize-dosettingswindowcontents-method">2. Optimize <code>DoSettingsWindowContents</code> Method</h3>
-<p><strong>Title:</strong> Optimize <code>DoSettingsWindowContents</code> Method<br />
-<strong>Implementation Idea:</strong> Check if the <code>DoSettingsWindowContents</code> method in <code>PawnBadgeCCMod</code> is efficiently handling UI elements. Consider using a <code>List</code> or <code>Dictionary</code> to manage badge visibility settings for better performance, especially if the number of badges is large.<br />
-<strong>Confidence:</strong> Medium<br />
-<strong>Source:</strong> Semantic summary (no Trello card)</p>
-<h3 id="validate-updatebadges-method">3. Validate <code>UpdateBadges</code> Method</h3>
-<p><strong>Title:</strong> Validate <code>UpdateBadges</code> Method<br />
-<strong>Implementation Idea:</strong> Ensure that the <code>UpdateBadges</code> method in <code>PawnBadgeCCMod</code> correctly updates badge visibility based on the current settings. This method should be called after any setting changes to reflect the new state.<br />
-<strong>Confidence:</strong> High<br />
-<strong>Source:</strong> Semantic summary (no Trello card)</p>
-<h3 id="check-writesettings-method">4. Check <code>WriteSettings</code> Method</h3>
-<p><strong>Title:</strong> Check <code>WriteSettings</code> Method<br />
-<strong>Implementation Idea:</strong> Verify that the <code>WriteSettings</code> method in <code>PawnBadgeCCMod</code> correctly writes the current settings to a file or a persistent storage mechanism. This ensures that settings persist across game sessions.<br />
-<strong>Confidence:</strong> Medium<br />
-<strong>Source:</strong> Semantic summary (no Trello card)</p>
-<h3 id="review-setbadgesetvisibility-method">5. Review <code>setBadgeSetVisibility</code> Method</h3>
-<p><strong>Title:</strong> Review <code>setBadgeSetVisibility</code> Method<br />
-<strong>Implementation Idea:</strong> Ensure that the <code>setBadgeSetVisibility</code> method in <code>PawnBadgeCCMod</code> correctly updates the visibility of badge sets. This method should handle edge cases, such as invalid inputs or missing badge sets, gracefully.<br />
-<strong>Confidence:</strong> High<br />
-<strong>Source:</strong> Semantic summary (no Trello card)</p>
-<h3 id="ensure-settingscategory-returns-correct-name">6. Ensure <code>SettingsCategory</code> Returns Correct Name</h3>
-<p><strong>Title:</strong> Ensure <code>SettingsCategory</code> Returns Correct Name<br />
-<strong>Implementation Idea:</strong> Verify that the <code>SettingsCategory</code> method in <code>PawnBadgeCCMod</code> returns a string that accurately describes the settings category. This improves the user experience by providing clear and meaningful labels in the settings menu.<br />
-<strong>Confidence:</strong> Low<br />
-<strong>Source:</strong> Semantic summary (no Trello card)</p>
-<h3 id="check-for-unnecessary-code-in-pawnbadgeccmod">7. Check for Unnecessary Code in <code>PawnBadgeCCMod</code></h3>
-<p><strong>Title:</strong> Check for Unnecessary Code in <code>PawnBadgeCCMod</code><br />
-<strong>Implementation Idea:</strong> Review the <code>PawnBadgeCCMod</code> class for any unnecessary code or methods that could be removed or optimized. This helps in maintaining a clean and efficient codebase.<br />
-<strong>Confidence:</strong> Low<br />
-<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h1 id="recommendations-for-pawn-badge-collection">Recommendations for Pawn Badge - Collection</h1>
+<h2 id="optimize-exposedata-method-for-performance">1. <strong>Optimize ExposeData Method for Performance</strong></h2>
+<ul>
+<li><strong>Title:</strong> Optimize ExposeData Method for Performance</li>
+<li><strong>Implementation Idea:</strong> Ensure that the <code>ExposeData</code> method in <code>PawnBadgeCCSettings.cs</code> is as efficient as possible. This involves minimizing the number of data operations and ensuring that only necessary fields are serialized.</li>
+<li><strong>Confidence:</strong> High</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h2 id="check-for-null-values-in-dosettingswindowcontents">2. <strong>Check for Null Values in <code>DoSettingsWindowContents</code></strong></h2>
+<ul>
+<li><strong>Title:</strong> Check for Null Values in <code>DoSettingsWindowContents</code></li>
+<li><strong>Implementation Idea:</strong> Verify that the <code>DoSettingsWindowContents</code> method in <code>PawnBadgeCCMod.cs</code> handles null values appropriately. This can prevent potential runtime exceptions.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h2 id="ensure-thread-safety-in-updatebadges">3. <strong>Ensure Thread Safety in <code>UpdateBadges</code></strong></h2>
+<ul>
+<li><strong>Title:</strong> Ensure Thread Safety in <code>UpdateBadges</code></li>
+<li><strong>Implementation Idea:</strong> Make sure that the <code>UpdateBadges</code> method is thread-safe. This can prevent potential issues in a multi-threaded environment, such as when multiple pawns are being updated concurrently.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h2 id="improve-setbadgesetvisibility-method-efficiency">4. <strong>Improve <code>setBadgeSetVisibility</code> Method Efficiency</strong></h2>
+<ul>
+<li><strong>Title:</strong> Improve <code>setBadgeSetVisibility</code> Method Efficiency</li>
+<li><strong>Implementation Idea:</strong> Optimize the <code>setBadgeSetVisibility</code> method to reduce unnecessary computations and improve performance. This could involve caching results or reducing the complexity of the operations performed.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h2 id="validate-input-in-settingscategory">5. <strong>Validate Input in <code>SettingsCategory</code></strong></h2>
+<ul>
+<li><strong>Title:</strong> Validate Input in <code>SettingsCategory</code></li>
+<li><strong>Implementation Idea:</strong> Ensure that the <code>SettingsCategory</code> method in <code>PawnBadgeCCMod.cs</code> validates user input properly. This can help prevent invalid configurations and ensure the mod behaves as expected.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h2 id="refactor-writesettings-method-for-clarity">6. <strong>Refactor <code>WriteSettings</code> Method for Clarity</strong></h2>
+<ul>
+<li><strong>Title:</strong> Refactor <code>WriteSettings</code> Method for Clarity</li>
+<li><strong>Implementation Idea:</strong> Simplify the <code>WriteSettings</code> method in <code>PawnBadgeCCMod.cs</code> to improve readability. This can make the code easier to maintain and understand.</li>
+<li><strong>Confidence:</strong> Low</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
 
 </body>
 </html>

@@ -1,5 +1,8 @@
 # Changelog for PawnBadgeCC
 
+1.7.1 - Updated dependency: SaucyPigeon.PawnBadge -> [1.7] Pawn Badge Continued (Fork)
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 

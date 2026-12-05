@@ -14,11 +14,6 @@
     <li>1.7</li>
   </supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>SaucyPigeon.PawnBadge</packageId>
-      <displayName>Pawn Badge Fan Fork</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2526040241</steamWorkshopUrl>
-    </li>
   </modDependencies>
   <loadAfter>
     <li>SaucyPigeon.PawnBadge</li>
@@ -68,5 +63,56 @@ Texas Redhawks three mods:
 [/list] 
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2176592638][img]https://img.shields.io/github/v/release/emipa606/PawnBadgeCC?label=latest%20version&amp;style=plastic&amp;labelColor=0070cd&amp;color=white[/img][/url] | badges, combined</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.1</modVersion>
+  <modDependenciesByVersion>
+    <v1.1>
+      <li>
+        <packageId>SaucyPigeon.PawnBadge</packageId>
+        <displayName>Pawn Badge Fan Fork</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2526040241</steamWorkshopUrl>
+      </li>
+    </v1.1>
+    <v1.2>
+      <li>
+        <packageId>SaucyPigeon.PawnBadge</packageId>
+        <displayName>Pawn Badge Fan Fork</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2526040241</steamWorkshopUrl>
+      </li>
+    </v1.2>
+    <v1.3>
+      <li>
+        <packageId>SaucyPigeon.PawnBadge</packageId>
+        <displayName>Pawn Badge Fan Fork</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2526040241</steamWorkshopUrl>
+      </li>
+    </v1.3>
+    <v1.4>
+      <li>
+        <packageId>SaucyPigeon.PawnBadge</packageId>
+        <displayName>Pawn Badge Fan Fork</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2526040241</steamWorkshopUrl>
+      </li>
+    </v1.4>
+    <v1.5>
+      <li>
+        <packageId>SaucyPigeon.PawnBadge</packageId>
+        <displayName>Pawn Badge Fan Fork</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2526040241</steamWorkshopUrl>
+      </li>
+    </v1.5>
+    <v1.6>
+      <li>
+        <packageId>SaucyPigeon.PawnBadge</packageId>
+        <displayName>Pawn Badge Fan Fork</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2526040241</steamWorkshopUrl>
+      </li>
+    </v1.6>
+    <v1.7>
+      <li>
+        <packageId>SaucyPigeon.PawnBadge</packageId>
+        <displayName>[1.7] Pawn Badge Continued (Fork)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3849072190</steamWorkshopUrl>
+      </li>
+    </v1.7>
+  </modDependenciesByVersion>
 </ModMetaData>
