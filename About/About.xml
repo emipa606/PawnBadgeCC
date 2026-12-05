@@ -14,6 +14,11 @@
     <li>1.7</li>
   </supportedVersions>
   <modDependencies>
+    <li>
+      <packageId>SaucyPigeon.PawnBadge</packageId>
+      <displayName>[1.7] Pawn Badge Continued (Fork)</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3849072190</steamWorkshopUrl>
+    </li>
   </modDependencies>
   <loadAfter>
     <li>SaucyPigeon.PawnBadge</li>
@@ -63,7 +68,7 @@ Texas Redhawks three mods:
 [/list] 
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2176592638][img]https://img.shields.io/github/v/release/emipa606/PawnBadgeCC?label=latest%20version&amp;style=plastic&amp;labelColor=0070cd&amp;color=white[/img][/url] | badges, combined</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.1</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.2</modVersion>
   <modDependenciesByVersion>
     <v1.1>
       <li>
